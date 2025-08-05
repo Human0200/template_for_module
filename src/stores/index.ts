@@ -1,0 +1,8 @@
+export { useAuthStore } from './auth'
+export { useFunnelStore } from './funnel'
+export { useSyncStore } from './sync'
+export { useChangeLogStore } from './changelog'
+export { useDealStore } from './deal'
+export { useContactStore } from './contact.ts'
+export { useCompanyStore } from './company.ts'
+export { useProductStore } from './product.ts'

@@ -1,0 +1,8 @@
+<svg width="24" height="24" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <!-- Blue background circle -->
+  <circle cx="24" cy="24" r="24" fill="#3D81F0" />
+  
+  <!-- Arrow paths (made white) -->
+  <path d="M26 18L20 12L28 6" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M14.5 17C13.1 19.4 12.5 22.4 12.8 25.3C13.1 28.2 14.3 30.9 16.3 32.8C18.3 34.7 20.9 35.8 23.7 36C26.5 36.2 29.3 35.5 31.6 34C33.9 32.5 35.6 30.3 36.4 27.7C37.2 25.1 37.1 22.3 36.1 19.8C35.1 17.3 33.2 15.3 30.9 14C28.6 12.7 25.9 12.2 23.1 12.6" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
